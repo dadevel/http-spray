@@ -1,7 +1,7 @@
 from requests import Response
 from requests.auth import HTTPBasicAuth
 
-from httpspray.module.base import BaseSpray
+from http_spray.module.base import BaseSpray
 
 
 class BasicSpray(BaseSpray):

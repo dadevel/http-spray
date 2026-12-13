@@ -1,7 +1,7 @@
 from requests import Response
 from requests_ntlm import HttpNtlmAuth
 
-from httpspray.module.base import BaseSpray
+from http_spray.module.base import BaseSpray
 
 
 class NTLMSpray(BaseSpray):

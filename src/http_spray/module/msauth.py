@@ -1,5 +1,5 @@
 from requests import Response
-from httpspray.module.oauth import OAuthSpray
+from http_spray.module.oauth import OAuthSpray
 
 
 class MSAuthSpray(OAuthSpray):

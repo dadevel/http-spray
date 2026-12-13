@@ -2,7 +2,7 @@ from argparse import Namespace
 
 from requests import Response
 
-from httpspray.module.base import BaseSpray
+from http_spray.module.base import BaseSpray
 
 
 class OAuthSpray(BaseSpray):

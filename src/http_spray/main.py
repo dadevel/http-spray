@@ -11,10 +11,10 @@ from requests import Response
 import urllib3
 import urllib3.connection
 
-from httpspray.module.basic import BasicSpray
-from httpspray.module.msauth import MSAuthSpray
-from httpspray.module.ntlm import NTLMSpray
-from httpspray.module.oauth import OAuthSpray
+from http_spray.module.basic import BasicSpray
+from http_spray.module.msauth import MSAuthSpray
+from http_spray.module.ntlm import NTLMSpray
+from http_spray.module.oauth import OAuthSpray
 
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)

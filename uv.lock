@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.14"
 
 [[package]]
@@ -140,8 +140,8 @@ wheels = [
 
 [[package]]
 name = "http-spray"
-version = "0.0.10"
-source = { virtual = "." }
+version = "0.0.13"
+source = { editable = "." }
 dependencies = [
     { name = "requests", extra = ["socks"] },
     { name = "requests-ntlm" },
